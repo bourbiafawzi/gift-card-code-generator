@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 40vh;
+  align-items: center;
+  justify-content: center;
+  background-image: url("nature.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: "Roboto", sans-serif;
+}
+
+h2 {
+  color: rgb(225, 241, 255);
+  margin-top: 10vh;
+  margin-bottom: 2vh;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  backdrop-filter: blur(10px);
+  z-index: 2;
+  background: rgba(247, 246, 246, 0.2);
+  border-radius: 10px;
+  margin-bottom: 20vh;
+}
+.top-container {
+  margin-bottom: 50px;
+  margin-top: 20px;
+  display: flex;
+  width: 100%;
+  padding: 0;
+}
+
+.top-container input {
+  width: 100%;
+  border: none;
+  background-color: transparent;
+  border-bottom: solid;
+  border-width: 2px;
+  border-color: rgb(195, 210, 224);
+  margin-right: 10px;
+  margin-left: 20px;
+  color: rgb(225, 241, 255);
+  height: 30px;
+  font-size: 30px;
+  text-align: center;
+}
+.top-container button {
+  border: none;
+  margin-right: 10px;
+  padding: 0 10px;
+  background-color: aqua;
+  line-height: 1;
+}
+.fa-plus {
+  color: rgb(35, 35, 97);
+  background-color: aqua;
+  border: none;
+  font-size: 20px;
+}
+
+.one-generator {
+  display: flex;
+}
+
+input:focus,
+input:hover {
+  outline: none;
+  border-width: 3px;
+  color: #ffffff;
+  border-color: aqua;
+  text-align: center;
+}
+
+.btn-generator:hover {
+  transform: scale(1.05);
+  background-color: rgb(195, 210, 224);
+  cursor: pointer;
+}
+.btn-generator:hover i {
+  transform: scale(1.05); /* rotation */ /* effet fluide */
+  background-color: rgb(195, 210, 224);
+}
+
+li {
+  display: flex;
+  height: 100%;
+  margin-bottom: 10px;
+}
+
+li div,
+li p {
+  padding: 10px 10px;
+  line-height: 1;
+  color: #ff9248;
+  font-weight: bold;
+}
+
+li div {
+  width: 70%;
+}
+
+li button {
+  border: none;
+  margin-left: 10px;
+  padding: 10px 10px;
+  background-color: #ff6700;
+  color: #ffd7b5;
+  line-height: 1;
+  cursor: pointer;
+}
+li button:hover {
+  transform: scale(1.05);
+  background-color: #ffd7b5;
+  color: #ff6700;
+}
+
+.hidden {
+  display: none;
+}
+
+.displayed {
+  height: 50vh;
+  width: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.copied {
+  background-color: #ffd7b5;
+  color: #ff6700;
+}
